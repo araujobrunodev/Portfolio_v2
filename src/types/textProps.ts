@@ -1,4 +1,4 @@
-export type textProps = {
+export type TextProps = {
     text:string,
     class:string,
     id?:string,
