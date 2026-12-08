@@ -1,6 +1,6 @@
 export type TextProps = {
     text:string,
-    class:string,
+    className:string,
     id?:string,
     is_title?:boolean,
     title_order?: number
