@@ -3,5 +3,5 @@ export type TextProps = {
     className:string,
     id?:string,
     is_title?:boolean,
-    title_order?: number
+    title_order?: "h1" | "h2" | "h3"
 }
