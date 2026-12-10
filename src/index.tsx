@@ -1,15 +1,15 @@
 import { RootLayoutProps } from "./types/rootLayoutProps"
-// import sidebar component 
+import Sidebar from "./components/Sidebar"
 
 const RootLayout = ({children}:RootLayoutProps) => {
     return (
         <div className="root_layout">
             <div className="sidebar_layout">
-                {/* sidebar component */}
+                <Sidebar />
             </div>
 
             <div className="main_content_layout">
-                {children}
+                { children }
             </div>
         </div>
     )
