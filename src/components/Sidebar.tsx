@@ -1,7 +1,9 @@
+import Menu from "./Menu"
+
 const Sidebar = () => {
     return (
         <div className="sidebar">
-            {/* Menu component */}
+            <Menu/>
 
             {/* PageList component */}
 
