@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router"
 import RootLayout from ".."
 import PageNotFound from "./PageNotFound"
 import AboutMe from "./AboutMe"
+import TechStack from "./TechStack"
 
 const router = createBrowserRouter([
     {
@@ -17,8 +18,8 @@ const router = createBrowserRouter([
                 element: <RootLayout children={'Projects'}/>
             },
             {
-                path: 'teck_stack',
-                element: <RootLayout children={'Teck stack'}/>
+                path: 'tech_stack',
+                element: <RootLayout children={<TechStack/>}/>
             }
         ]
     }
