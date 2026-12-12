@@ -1,11 +1,21 @@
+import Menu from "./Menu"
+import { HideSidebarContext } from "../contexts/hideSidebar"
+import { useState } from "react"
+import PageList from "./PageList"
+import Contacts from "./Contacts"
+
 const Sidebar = () => {
+    const [hide, setHide] = useState(false)
+
     return (
         <div className="sidebar">
-            {/* Menu component */}
+            <HideSidebarContext.Provider value={{setValue: setHide, value: hide}}>
+                <Menu/>
 
-            {/* PageList component */}
+                <PageList/>
 
-            {/* Contacts component */}
+                <Contacts/>
+            </HideSidebarContext.Provider>
         </div>
     )
 }
