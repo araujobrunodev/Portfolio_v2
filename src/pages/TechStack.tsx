@@ -47,7 +47,7 @@ const TechStack = () => {
             <Text className="tech_stack_title" text="Habilidades" is_title={true}/>
 
             <div className="tech_stack_section">
-                <Text className="tech_stack_heading" text="Principal" is_title={true} title_order="h2"/>
+                <Text className="tech_stack_heading" text="Principais" is_title={true} title_order="h2"/>
                 
                 <div className="section_icons">
                     { createIcons() }
@@ -55,7 +55,7 @@ const TechStack = () => {
             </div>
 
             <div className="tech_stack_section">
-                <Text className="tech_stack_heading" text="Secundário" is_title={true} title_order="h2"/>
+                <Text className="tech_stack_heading" text="Secundárias" is_title={true} title_order="h2"/>
             
                 <ul className="list_itens">
                     { createListOfChildren() }
