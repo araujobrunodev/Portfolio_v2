@@ -1,6 +1,7 @@
 import Menu from "./Menu"
 import { HideSidebarContext } from "../contexts/hideSidebar"
 import { useState } from "react"
+import PageList from "./PageList"
 
 const Sidebar = () => {
     const [hide, setHide] = useState(false)
@@ -10,7 +11,7 @@ const Sidebar = () => {
             <HideSidebarContext.Provider value={{setValue: setHide, value: hide}}>
                 <Menu/>
 
-                {/* PageList component */}
+                <PageList/>
 
                 {/* Contacts component */}
             </HideSidebarContext.Provider>
