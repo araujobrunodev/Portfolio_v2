@@ -1,10 +1,11 @@
 import { createBrowserRouter } from "react-router"
 import RootLayout from ".."
+import PageNotFound from "./PageNotFound"
 
 const router = createBrowserRouter([
     {
         path: '/',
-        errorElement: <RootLayout children={'404 page'}/>,
+        errorElement: <RootLayout children={<PageNotFound/>}/>,
         children: [
             {
                 path: '/',
