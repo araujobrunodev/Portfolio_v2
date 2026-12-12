@@ -1,6 +1,7 @@
 import { createBrowserRouter } from "react-router"
 import RootLayout from ".."
 import PageNotFound from "./PageNotFound"
+import AboutMe from "./AboutMe"
 
 const router = createBrowserRouter([
     {
@@ -9,7 +10,7 @@ const router = createBrowserRouter([
         children: [
             {
                 path: '/',
-                element: <RootLayout children={'Homepage'}/>
+                element: <RootLayout children={<AboutMe/>}/>
             },
             {
                 path: 'projects',
