@@ -4,8 +4,8 @@ import "./style.css"
 
 const RootLayout = ({children}:RootLayoutProps) => {
     return (
-        <div className="h-screen w-screen flex flex-col md:flex-row">
-            <div className="bg-secondary flex-2">
+        <div className="bg-primary h-screen w-screen flex flex-col md:flex-row">
+            <div className="bg-secondary flex-2 rounded-b-4xl md:rounded-b-none">
                 <Sidebar />
             </div>
 
