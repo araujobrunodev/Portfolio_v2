@@ -28,13 +28,13 @@ const Menu = () => {
 
     if (match) {
         return (
-            <Button className="menu_button" imagePath={menuImage} onClick={() => showSidebar()} height={100} width={100} imageDescription="Menu button"/>
+            <Button className="w-[17%] flex flex-1 ml-2" imagePath={menuImage} onClick={() => showSidebar()} height={50} width={50} imageDescription="Menu button"/>
         )
     } else {
         hideSidebarContext.setValue(false)
         
         return (
-            <Image className="menu_cloud" source={cloudImage} height={100} width={100} alt="Menu cloud"/>
+            <Image className="w-full" source={cloudImage} height={100} width={100} alt="Menu cloud"/>
         )
     }
 }
