@@ -10,7 +10,7 @@ const RootLayout = ({children}:RootLayoutProps) => {
 
     return (
         <div className="bg-primary relative h-screen w-screen flex flex-col md:flex-row">
-            <div className={`${!hide ? style : ""} fixed w-full bg-secondary md:static flex-2 md:rounded-b-none`}>
+            <div className={`${!hide ? style : ""} fixed w-full bg-secondary md:static flex-2 md:rounded-b-none md:flex`}>
                 <HideSidebarContext.Provider value={{setValue: setHide, value: hide}}>
                     <Sidebar />
                 </HideSidebarContext.Provider>
