@@ -16,7 +16,7 @@ const RootLayout = ({children}:RootLayoutProps) => {
                 </HideSidebarContext.Provider>
             </div>
 
-            <div className="bg-primary h-11/12 md:h-full md:w-3/4 shrink">
+            <div className="bg-primary h-11/12 mt-[20%] md:mt-0 md:h-full md:w-3/4 shrink">
                 { children }
             </div>
         </div>
