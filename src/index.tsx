@@ -6,10 +6,11 @@ import { useState } from "react"
 
 const RootLayout = ({children}:RootLayoutProps) => {
     const [hide, setHide] = useState(false)
+    const style = 'rounded-b-4xl'
 
     return (
-        <div className="bg-primary h-screen w-screen flex flex-col md:flex-row">
-            <div className="bg-secondary flex-2 rounded-b-4xl md:rounded-b-none">
+        <div className="bg-primary relative h-screen w-screen flex flex-col md:flex-row">
+            <div className={`${!hide ? style : ""} fixed w-full bg-secondary md:static flex-2 md:rounded-b-none`}>
                 <HideSidebarContext.Provider value={{setValue: setHide, value: hide}}>
                     <Sidebar />
                 </HideSidebarContext.Provider>
