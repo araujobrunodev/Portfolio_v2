@@ -8,7 +8,7 @@ const Sidebar = () => {
     const [hide, setHide] = useState(false)
 
     return (
-        <div className="sidebar">
+        <div className="flex flex-col gap-y-11 mb-3">
             <HideSidebarContext.Provider value={{setValue: setHide, value: hide}}>
                 <Menu/>
 
