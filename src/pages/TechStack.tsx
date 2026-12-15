@@ -10,8 +10,8 @@ const TechStack = () => {
     const createListOfChildren = () => {
         const knowledges = ['Topologia', 'Arquitetura windows', 'Arquitetura linux', 'Bash', 'C#', 'Unity 3D']
     
-        return knowledges.map((item) => {
-            return <li className="item">
+        return knowledges.map((item, index) => {
+            return <li className="text" key={index}>
                 {item}
             </li>
         })
@@ -37,27 +37,27 @@ const TechStack = () => {
             }
         ]
 
-        return icons.map((icon) => {
-            return <Image className="tech_stack_image" source={icon.path} width={30} height={30} alt={icon.description}/>
+        return icons.map((icon, index) => {
+            return <Image className="flex-1 md:size-[3.3rem]" key={index} source={icon.path} width={30} height={30} alt={icon.description}/>
         })
     }
 
     return (
-        <div className="tech_stack">
-            <Text className="tech_stack_title" text="Habilidades" is_title={true}/>
+        <div className="flex w-full flex-col gap-5 pl-[5%] pr-[5%] md:pl-[15%] md:pr-[15%]">
+            <Text className="flex-1 title-1 text-center" text="Habilidades" is_title={true}/>
 
             <div className="tech_stack_section">
-                <Text className="tech_stack_heading" text="Principais" is_title={true} title_order="h2"/>
+                <Text className="flex-2 title-2 text-center bg-primary ml-[20%] mr-[20%]" text="Principais" is_title={true} title_order="h2"/>
                 
-                <div className="section_icons">
+                <div className="flex flex-row items-center gap-5 ml-[10%] mr-[10%] md:ml-[25%] md:mr-[25%]">
                     { createIcons() }
                 </div>
             </div>
 
             <div className="tech_stack_section">
-                <Text className="tech_stack_heading" text="Secundárias" is_title={true} title_order="h2"/>
+                <Text className="flex-2 title-2 text-center bg-primary ml-[20%] mr-[20%]" text="Secundárias" is_title={true} title_order="h2"/>
             
-                <ul className="list_itens">
+                <ul className="flex-1 flex flex-col flex-wrap gap-3 list-disc list-inside text">
                     { createListOfChildren() }
                 </ul>
             </div>
