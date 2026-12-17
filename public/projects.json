@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Jogo da velha",
+        "description": "Um jogo da velha que pode ser jogado com amigos. Para jogar basta compartilha o seu id para o convidado e espera-lo aceita para iniciar.",
+        "link": "https://tic-tac-toe-5k9d.onrender.com/",
+        "teckStack": ["react", "websocket", "typescript"]
+    },
+    {
+        "title": "Air girl",
+        "description": "Um jogo onde se tem que marca o maior ponto possivel sem ser interrompido.",
+        "link": "https://air-girl.onrender.com/",
+        "teckStack": ["react", "typescript"]
+    },
+    {
+        "title": "Pliw",
+        "description": "Esse jogo tem o objetivo de subir de nível atingindo uma pontuação específica. Para ganhar pontos, o jogador deve apertar as bolinhas que fica na tela.",
+        "link": "https://pliw.netlify.app/",
+        "teckStack": ["unity3d", "c#"]
+    }
+]
