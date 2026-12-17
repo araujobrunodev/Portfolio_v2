@@ -3,6 +3,7 @@ import RootLayout from ".."
 import PageNotFound from "./PageNotFound"
 import AboutMe from "./AboutMe"
 import TechStack from "./TechStack"
+import Projects from "./Projects"
 
 const router = createBrowserRouter([
     {
@@ -15,7 +16,7 @@ const router = createBrowserRouter([
             },
             {
                 path: 'projects',
-                element: <RootLayout children={'Projects'}/>
+                element: <RootLayout children={<Projects/>}/>
             },
             {
                 path: 'tech_stack',
