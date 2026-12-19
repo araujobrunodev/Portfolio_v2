@@ -50,20 +50,20 @@ const Projects = () => {
 
     if (is_loading || request_failed.length !== 0 || json_file.length === 0) {
         return (
-            <Text className="" text={warn} is_title={true} />
+            <Text className="flex-1 mr-[10%] ml-[10%] p-3 rounded-xl title-1 bg-secondary text-center" text={warn} is_title={true} />
         )
     }
 
     const dotNavigation = () => {
         return json_file.map((_, index) => {
             const current_dot = current_project === index ? dot_page_marked_icon : dot_page_unmarked_icon
-            return <Image className="" width={20} height={20} source={current_dot} alt="Dot icone" key={index} />
+            return <Image className="flex-1 size-[0.9rem]" width={20} height={20} source={current_dot} alt="Dot icone" key={index} />
         })
     }
 
     const techStackUsed = () => {
         return json_file[current_project].techStack.map((tech, index) => {
-            return <Image className="" width={20} height={20} source={TECH_STACK_ICONS[tech]} alt={`${tech} icone`} key={index} />
+            return <Image className="flex-1 object-fill rounded-full bg-gray-500" width={20} height={20} source={TECH_STACK_ICONS[tech]} alt={`${tech} icone`} key={index} />
         })
     }
 
@@ -78,33 +78,35 @@ const Projects = () => {
     }
 
     return (
-        <div className="">
-            <Text className="" text="Projetos" is_title={true} />
+        <div className="w-full flex-1 flex flex-col items-center mr-[2%] ml-[2%]">
+            <Text className="flex-1 title-1" text="Projetos" is_title={true} />
 
-            <div className="">
-                <div className="">
-                    <Button className="" height={20} width={20} imagePath={arrow_left_icon} onClick={() => previousProject()} imageDescription="Seta esquerda icone" />
+            <div className="flex-1 flex flex-col rounded-xl bg-secondary gap-2 pt-2 pb-2 md:ml-10 md:mr-10">
+                <div className="flex-1 flex flex-row">
+                    <Button className="self-center size-full object-scale-down" height={20} width={20} imagePath={arrow_left_icon} onClick={() => previousProject()} imageDescription="Seta esquerda icone" />
 
-                    <div className="">
-                        <Text className="" text={json_file[current_project].title} is_title={true} title_order="h2" />
+                    <div className="flex flex-col gap-2 rounded-xl bg-secondary-lighten p-3">
+                        <Text className="bg-primary leading-10 title-2 flex-1 text-center ml-[20%] mr-[20%]" text={json_file[current_project].title} is_title={true} title_order="h2" />
 
-                        <div className="">
-                            <Text className="" is_title={false} text={json_file[current_project].description} />
+                        <div className=" flex flex-row gap-2 flex-wrap">
+                            <Text className="bg-secondary text rounded-xl p-2" is_title={false} text={json_file[current_project].description} />
 
-                            <div className="">
-                                <Text className="" text="Tecnologia usada" is_title={true} title_order="h3" />
+                            <div className="bg-secondary flex-1 rounded-xl flex flex-col gap-2 pb-2 pt-2">
+                                <Text className="text flex-1 text-center md:p-1" text="Tecnologia usada" is_title={true} title_order="h3" />
 
-                                {techStackUsed()}
+                                <div className="flex-1 flex w-1/2 self-center items-centers flex-row flex-wrap gap-2 md:gap-4 p-2">
+                                    {techStackUsed()}
+                                </div>
                             </div>
                         </div>
 
-                        <HyperLinkImage className="" height={20} width={20} imagePath={external_link_icon} link={json_file[current_project].link} target="_self" imageDescription="external link icone" />
+                        <HyperLinkImage className="self-end size-fit object-scale-down" height={20} width={20} imagePath={external_link_icon} link={json_file[current_project].link} target="_self" imageDescription="external link icone" />
                     </div>
 
-                    <Button className="" height={20} width={20} imagePath={arrow_right_icon} onClick={() => nextProject()} imageDescription="Seta direita icone" />
+                    <Button className="self-center size-full object-scale-down" height={20} width={20} imagePath={arrow_right_icon} onClick={() => nextProject()} imageDescription="Seta direita icone" />
                 </div>
 
-                <div className="">
+                <div className="flex-1 flex">
                     {dotNavigation()}
                 </div>
             </div>
