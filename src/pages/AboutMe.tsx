@@ -2,7 +2,7 @@ import Text from "../components/Text"
 
 const AboutMe = () => {
     return (
-        <div className="w-full flex-1 flex flex-col text-tertiary font-inter gap-3">
+        <div className="w-full animate-spotlight-drop flex-1 flex flex-col text-tertiary font-inter gap-3">
             <Text className="text-4xl text-center" text="Bruno Araujo Santos" is_title={true}/>
             <Text className="text-3xl text-center" text="Fullstack" is_title={true} title_order="h2"/>
             <Text 

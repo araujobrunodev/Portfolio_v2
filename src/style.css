@@ -6,6 +6,24 @@
     --color-secondary-lighten: #322E45;
     --color-tertiary: #22D3EE;
     --font-inter: "Inter", sans-serif;
+    --animate-spotlight-drop: spotlight_drop 1.2s ease-out;
+
+    @keyframes spotlight_drop {
+        0% {
+            opacity: 0;
+            clip-path: circle(10% at 50% 0%);
+            filter: invert(100%) blur(12px);
+        }
+        50% {
+            clip-path: circle(10% at 50% 100%);
+            filter: invert(60%) blur(6px);
+        }
+        100% {
+            opacity: 1;
+            clip-path: circle(150% at 50% 100%);
+            filter: invert(0%)  blur(0px);
+        }
+    }
 }
 
 @layer components {
