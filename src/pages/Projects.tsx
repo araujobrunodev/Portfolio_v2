@@ -78,7 +78,7 @@ const Projects = () => {
     }
 
     return (
-        <div className="w-full flex-1 flex flex-col items-center mr-[2%] ml-[2%]">
+        <div className="animate-spotlight-drop w-full flex-1 flex flex-col items-center mr-[2%] ml-[2%]">
             <Text className="flex-1 title-1" text="Projetos" is_title={true} />
 
             <div className="flex-1 flex flex-col rounded-xl bg-secondary gap-2 pt-2 pb-2 md:ml-10 md:mr-10">

@@ -43,7 +43,7 @@ const TechStack = () => {
     }
 
     return (
-        <div className="flex w-full flex-col gap-5 pl-[5%] pr-[5%] md:pl-[15%] md:pr-[15%]">
+        <div className="animate-spotlight-drop flex w-full flex-col gap-5 pl-[5%] pr-[5%] md:pl-[15%] md:pr-[15%]">
             <Text className="flex-1 title-1 text-center" text="Habilidades" is_title={true}/>
 
             <div className="tech_stack_section">
