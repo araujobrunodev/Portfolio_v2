@@ -12,8 +12,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: 'yarn'
       - run: yarn install --frozen-lockfile
-      - run: yarn build --base=/${{ github.event.repository.name }}/
+      - run: yarn tsc -b && yarn vite build --base=/${{ github.event.repository.name }}/
+      - run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: './dist'
