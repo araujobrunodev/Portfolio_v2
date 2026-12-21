@@ -31,7 +31,7 @@ const Projects = () => {
     const warn = is_loading ? "Carregando os projetos" : (request_failed || "Nenhum projeto encontrado")
 
     useEffect(() => {
-        fetch("/projects.json")
+        fetch(`${import.meta.env.BASE_URL}projects.json`)
             .then((resp) => {
                 if (!resp.ok) throw new Error(resp.statusText || `Código de status: ${resp.status}`)
 
